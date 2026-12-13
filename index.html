@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Paim Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span>Bruno Paim</span></a>
+
+        <ul class="nav-links">
+            
+            <li>
+                <a href="#games">Games</a>
+            </li>
+
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+
+         <a href="https://notquiterightstudio.itch.io/" class="visit-btn">Visit on Itch.io</a>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            
+            <div class="info-box">
+
+                <div class="text">
+                    <h3>BRUNO PAIM</h3>
+                    <span>Aspiring Game Programmer</span>
+                </div>
+
+            <div class="socials">
+              <a href="https://notquiterightstudio.itch.io/">
+                 <i class="fa-brands fa-itch-io"></i>
+              </a>
+
+              <a  href= "https://www.linkedin.com/in/brunoppaim/">
+                <i class="fa-brands fa-linkedin"></i> 
+              </a>
+            </div>
+
+          </div>
+        </div>
+    </section>
+
+    <section id="games" class="games">
+        <h2 class="section-title">GAMES</h2>
+
+        <div class="creations-grid">
+
+            <div class="creation-card">
+                
+            <div class="creation-card-images">
+                <div class="creation-card-mainimg">
+                    <img src="Games/Gouge/GougeLogoOfficialUpdated.png" alt="">
+                </div>
+
+                <div class="creation-card-subimg">
+                     <img src="Games/Gouge/GougeBanner1.png" alt="">
+                </div>
+            </div>
+
+                <h3>GOUGE</h3>
+                <p>A horror, wave-based melee combat game.</p>
+                <div class="btn-group"> 
+                      <div class="btn" onclick="ToggleElement('GougeDetailsText')">See details</div>
+            
+                     <a href="https://notquiterightstudio.itch.io/gouge" class="btn">View on Itch.io</a>
+                </div>
+
+                <p id="GougeDetailsText" style="font-size: 3xl; color: white;" hidden>
+                     GOUGE combined my love of unsettling horror and melee combat. I created it to hone my Unreal Engine & pixel art skills.
+                     This game also allowed me to experiment with 3D level design, UI design, Enemy AI behaviour trees, and unique systems like the "slaughter" system
+                     (essentially Doom's glory kill system). I am still working on this game occasionally and plan to release a few more updates on Itch.io.
+                </p>
+
+            </div>
+
+
+            <div class="creation-card">
+
+                  <div class="creation-card-images">
+                <div class="creation-card-mainimg">
+                    <img src="Games/CoolMathCombat/CMCLogo.png"  alt="">
+                </div>
+
+                  <div class="creation-card-subimg">
+                     <img src="Games/CoolMathCombat/CMCBanner.png" alt="">
+                </div>
+            </div>
+
+                <h3>Cool Math Combat</h3>
+                <p>A platform fighter based on the iconic Cool Math Games website.</p>
+                <div class="btn-group">
+                    <div class="btn" onclick="ToggleElement('CMCDetailsText')">See details</div>
+                    <a href="https://notquiterightstudio.itch.io/cool-math-combat" class="btn">View on Itch.io</a>
+                </div>
+
+                <div class="details-panel" id = "CMCDetailsText" hidden>
+                    <p style="font-size: 3xl; color: white;">
+                    This game was my Major Project in Year 12 for my Design & Technology course. 
+                    It was incredibly fun to work on and it featured around 100+ pixel animations and a handful of maps.
+                    As a part of this project, I was required to produce a 40 page Portfolio that outlined goals, development processes,
+                    and techniques used to create my final product. 
+                    </p>
+
+                    <p style="font-size: 3xl; color: rgb(255, 255, 255);">
+                         You can view it below:
+                    </p>
+                    
+                     <div class="socials">
+                      <a href="https://drive.google.com/file/d/1wtq0CR_vd0QK5s6oaYVmb9tmdpt44PDp/view">
+                        <i class="fa-solid fa-link"></i>
+                    </a>
+                     </div>
+                </div>
+            </div>
+
+            <div class="creation-card">
+                <div class="creation-card-images">
+                <div class="creation-card-mainimg">
+                    <img src="Games/PassingBy/PassingByLogo.png" alt="">
+                </div>
+
+                <div class="creation-card-subimg">
+                     <img src="Games/PassingBy/PassingByBanner.png" alt="">
+                </div>
+            </div>
+
+                <h3>Passing By</h3>
+                <p>A game-jam project hosted by The Academy of Interactive Entertainment (AIE)</p>
+                <div class="btn-group">
+                    <div class="btn" onclick="ToggleElement('PassingByDetailsText')">See details</div>
+                </div>
+
+                 <div class="details-panel" id = "PassingByDetailsText" hidden>
+                    <p style="font-size: 3xl; color: white;">
+                    This game was programmed in Godot and I worked in a small team of friends for the duration of the two days.
+                    The theme for this game jam was drift, and my group decided to create a simple, cosy farming game where you 
+                    collect and grow seeds that drift past a window. I assisted by programming and providing debug/testing assets.
+                    </p>
+                     </div>
+                </div>
+            </div>
+        </div>
+
+         <script>
+            function ToggleElement(text){
+            const element = document.getElementById(text);
+            element.hidden = !element.hidden;
+            }
+        </script>
+
+    </section>
+
+    <section class="contact" id="contact">
+         <h2 class="section-title">CONTACT</h2>
+
+         <div class="contact-list">
+            <p>Work: brunopaim.dev@gmail.com</p>
+            <p>Personal: bruno_petroli@icloud.com</p>
+
+            <div class="socials">
+                <a href="https://notquiterightstudio.itch.io/">
+                <i class="fa-brands fa-itch-io"></i>
+                </a>
+
+                <a href= "https://www.linkedin.com/in/brunoppaim/">
+                <i class="fa-brands fa-linkedin"></i> 
+                </a>
+            </div>
+         </div>
+
+      
+    </section>
+</body>
+</html>

@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+    text-decoration: none;
+    scroll-behavior: smooth;
+    list-style: none;
+    cursor: url("Games/Main/Pointer.png"), auto
+    
+}
+
+body{
+    background-image: url("Games/Main/MainBackground.png");
+    background-position: center;
+    background-attachment: fixed; 
+}
+
+header{
+    position : fixed;
+    top : 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    background-color: #2b2f3a3b;
+    backdrop-filter: blur(8px);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 3rem;
+    z-index: 1000;
+}
+
+.logo{
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-wrap: nowrap;
+    transition: 0.3s ease-in-out;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+    cursor: url("Games/Main/Clicker.png"), auto;
+}
+
+.nav-links{
+    display: flex;
+    gap: 2rem;
+}
+
+li a{
+    position: relative;
+    color: white;
+    font-weight: 300;
+}
+
+li a::before
+{
+    position: absolute;
+    content: '';
+    width: 0;
+    left: 0;
+    height: 5px;
+    top: 25px;
+    border-radius: 1rem;
+    transition: 0.3s ease-in-out;
+    background: linear-gradient(to right,rgb(23, 32, 37), rgb(95, 105, 157))
+}
+
+li a:hover::before{
+    width: 100%;
+    cursor: url("Games/Main/Clicker.png"), auto;
+}
+
+.visit-btn{
+    padding: 0.8rem 1.5rem;
+    border-radius: 3rem;
+    border: none;
+    font-weight: 500;
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    text-wrap: nowrap;
+    transition: 0.3 ease-in-out;
+    background: linear-gradient(to right,rgb(44, 79, 102), rgb(80, 28, 28))
+}
+
+.visit-btn:hover{
+    background: linear-gradient(to right,rgb(80, 28, 28), rgb(44, 79, 102));
+    transform: scale(1.03);
+    cursor: url("Games/Main/Clicker.png"), auto
+}
+
+
+#menu-icon{
+    font-size: 2rem;
+    display: none;
+}
+
+section{
+    min-height: 100vh;
+    padding: 3rem 12%;
+    width: 100%;
+    position: relative;
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.about .about-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.about .about-text{
+    color: white;
+}
+
+.info-box{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+  
+}
+
+.info-box h3{
+    color: white;
+    font-size: 4rem;
+    font-weight: 600;
+}
+
+.info-box span{
+        background: linear-gradient(to right,rgb(59, 94, 158), rgba(114, 36, 36));
+        background-clip: text;
+        color: transparent;
+        font-size: 2rem;
+}
+
+.btn-group{
+    display: flex;
+    gap: 1rem;
+}
+.btn{
+    border-radius: 3rem;
+    padding: 0.5rem 1.5rem;
+    border: 2px solid rgb(40, 62, 104);
+    color: rgb(137, 142, 155);
+    cursor: pointer;
+    font-weight: 500;
+    text-wrap: nowrap;
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover{
+    background-color: rgb(84, 92, 110);
+    color: rgb(0, 0, 0);
+    cursor: url("Games/Main/Clicker.png"), auto
+}
+.socials{
+    display: flex;
+    gap: 2rem;
+    padding-top: 5px;
+}
+.socials i{
+    font-size: 2.5rem;
+    cursor:pointer;
+    transition: 0.2 ease-in-out;
+    color: white;
+}
+.socials i:hover{
+    transform:scale(1.1);
+    cursor: url("Games/Main/Clicker.png"), auto
+}
+
+.creations-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(10, auto);
+    gap: 2rem; /* Optional spacing between items */
+}
+
+.creation-card{
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    border: 2px solid rgb(36, 40, 46);
+    background-color: rgb(18, 18, 19, 0.7);
+    color: rgb(157, 161, 168);
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.3 ease-in-out;
+}
+
+.creation-card:hover{
+    border: 2px solid rgb(36, 53, 77);
+    background-color: rgba(12, 12, 12, 0.865);
+    transform: translargba(1, 1, 1, 0.142);
+    cursor: url("Games/Main/Clicker.png"), auto
+}
+
+.creation-card-images{
+    display: flex;
+    flex-direction: row;
+}
+
+.creation-card-mainimg img{
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}   
+
+.creation-card-subimg{
+    margin-left: auto;
+}
+
+.creation-card-subimg img{
+    width: 100%;
+    justify-content: center;
+
+}   
+
+.creation-card:hover .btn{
+    border: 2px solid white;
+    color: white;
+    cursor: url("Games/Main/Clicker.png"), auto;
+}
+
+.creation-card:hover .btn:hover{
+    border: 2px solid rgb(185, 185, 185);
+    background-color: rgb(255, 255, 255);
+    color: black;
+    cursor: url("Games/Main/Clicker.png"), auto;
+}
+
+.creation-card h3{
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.creation-card p{
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.section-title{
+      color: rgb(95, 102, 124);
+      font-size: 5rem;
+      text-align: center;
+      padding-bottom: 20px;
+}
+
+.contact-list{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.contact-list p{
+    color: rgb(175, 175, 180);
+    font-size: 2rem;
+    font-weight: 30;
+}
